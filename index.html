@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HelpNeed - Together We Can Help</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <h2>HelpNeed</h2>
+
+        <ul>
+            <li>Home</li>
+            <li>Find Help</li>
+            <li>Offer Help</li>
+            <li>About Us</li>
+        </ul>
+
+        <button>Get Started</button>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Together, We Can Make a Difference.</h1>
+
+            <p>
+                HelpNeed connects people who need help
+                with those who are willing to make a difference.
+                Every small act of kindness matters.
+            </p>
+
+            <div class="hero-buttons">
+                <button>Find Help</button>
+                <button>Offer Help</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES SECTION -->
+    <section class="categories">
+
+        <h2>How Can We Help?</h2>
+
+        <p>Choose a category to find the help you need.</p>
+
+        <div class="category-container">
+
+            <div class="category-card" onclick="filterCategory('Food & Groceries')">
+                <h3>Food & Groceries</h3>
+                <p>Get help with daily food essentials.</p>
+            </div>
+
+            <div class="category-card" onclick="filterCategory('Clothing')">
+                <h3>Clothing</h3>
+                <p>Find clothes for yourself and your family.</p>
+            </div>
+
+            <div class="category-card" onclick="filterCategory('Education')">
+                <h3>Education</h3>
+                <p>Get books, stationery and learning support.</p>
+            </div>
+
+            <div class="category-card" onclick="filterCategory('Medical Help')">
+                <h3>Medical Help</h3>
+                <p>Find support for essential medical needs.</p>
+            </div>
+
+            <div class="category-card" onclick="filterCategory('Shelter')">
+                <h3>Shelter</h3>
+                <p>Find support for basic shelter needs.</p>
+            </div>
+
+            <div class="category-card" onclick="filterCategory('Other Help')">
+                <h3>Other Help</h3>
+                <p>Request other kinds of assistance.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REQUEST HELP FORM -->
+    <section class="request-section">
+
+        <h2>Need Some Help?</h2>
+
+        <p>Tell us what you need. Someone may be able to help.</p>
+
+        <form id="helpForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="text"
+                id="location"
+                placeholder="Your Location"
+                required
+            >
+
+            <select id="category" required>
+
+                <option value="">Select Help Category</option>
+                <option>Food & Groceries</option>
+                <option>Clothing</option>
+                <option>Education</option>
+                <option>Medical Help</option>
+                <option>Shelter</option>
+                <option>Other Help</option>
+
+            </select>
+
+            <textarea
+                id="description"
+                placeholder="Describe what help you need..."
+                required
+            ></textarea>
+
+            <button type="submit">Submit Request</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- DISPLAY HELP REQUESTS -->
+    <section class="requests-section" id="requests-section">
+
+        <h2>People Who Need Help</h2>
+
+        <p>Here are the latest requests from our community.</p>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by category or location..."
+        >
+
+        <div id="requestsContainer" class="requests-container">
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

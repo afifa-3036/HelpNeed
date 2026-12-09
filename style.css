@@ -1,0 +1,344 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8faf9;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: white;
+}
+
+.navbar h2 {
+    color: #16865d;
+    font-size: 26px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.navbar ul li {
+    color: #444;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.navbar button {
+    background-color: #16865d;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.navbar button:hover {
+    background-color: #106b49;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #eaf6ef;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #174d38;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.hero-buttons button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 7px;
+    background-color: #16865d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero-buttons button:hover {
+    background-color: #106b49;
+}
+
+
+/* CATEGORIES SECTION */
+
+.categories {
+    padding: 70px 60px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.categories h2 {
+    font-size: 32px;
+    color: #174d38;
+    margin-bottom: 12px;
+}
+
+.categories > p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    padding: 35px 20px;
+    background-color: #f1f8f4;
+    border-radius: 12px;
+    border: 1px solid #e0eee5;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.category-card h3 {
+    color: #16865d;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.category-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+
+/* REQUEST HELP FORM */
+
+.request-section {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #eaf6ef;
+}
+
+.request-section h2 {
+    font-size: 32px;
+    color: #174d38;
+    margin-bottom: 12px;
+}
+
+.request-section > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+#helpForm {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#helpForm input,
+#helpForm select,
+#helpForm textarea {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+#helpForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#helpForm input:focus,
+#helpForm select:focus,
+#helpForm textarea:focus {
+    border-color: #16865d;
+}
+
+#helpForm button {
+    padding: 14px;
+    background-color: #16865d;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#helpForm button:hover {
+    background-color: #106b49;
+}
+
+
+/* PEOPLE WHO NEED HELP SECTION */
+
+.requests-section {
+    padding: 70px 60px;
+    text-align: center;
+    background-color: white;
+}
+
+.requests-section h2 {
+    font-size: 32px;
+    color: #174d38;
+    margin-bottom: 12px;
+}
+
+.requests-section > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.requests-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* REQUEST CARDS */
+
+.request-card {
+    padding: 25px;
+    text-align: left;
+    background-color: #f1f8f4;
+    border: 1px solid #e0eee5;
+    border-radius: 10px;
+}
+
+.request-card h3 {
+    color: #16865d;
+    margin-bottom: 12px;
+}
+
+.request-card p {
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.request-card span {
+    display: inline-block;
+    padding: 6px 10px;
+    background-color: #d9f0e3;
+    color: #106b49;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+
+/* SEARCH BAR */
+
+#searchInput {
+    width: 100%;
+    max-width: 500px;
+    padding: 14px;
+    margin-bottom: 30px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #16865d;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .category-container,
+    .requests-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categories,
+    .requests-section {
+        padding: 50px 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .category-container,
+    .requests-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+}
